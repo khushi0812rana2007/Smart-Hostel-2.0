@@ -1,0 +1,7 @@
+{
+  "name": "Smart Hostel Management System",
+  "description": "Comprehensive B.Tech 3rd-Semester Web Technology Live Project: Responsive digital hostel ecosystem with interactive maps, smart room allocation, digital gate pass, complaint heatmap, and student/warden portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
